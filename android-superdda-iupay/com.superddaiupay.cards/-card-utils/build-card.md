@@ -1,6 +1,0 @@
-[android-superdda-iupay](../../index.md) / [com.superddaiupay.cards](../index.md) / [CardUtils](index.md) / [buildCard](./build-card.md)
-
-# buildCard
-
-`fun buildCard(context: `[`Context`](https://developer.android.com/reference/android/content/Context.html)`, view: `[`View`](https://developer.android.com/reference/android/view/View.html)`, params: `[`CardParams`](../-card-params/index.md)`?): `[`View`](https://developer.android.com/reference/android/view/View.html)
-`fun buildCard(context: `[`Context`](https://developer.android.com/reference/android/content/Context.html)`, view: `[`View`](https://developer.android.com/reference/android/view/View.html)`, cardParams: `[`CardParams`](../-card-params/index.md)`?): `[`View`](https://developer.android.com/reference/android/view/View.html)
